@@ -73,7 +73,7 @@ const LoginPage = () => {
 
     return (
         <div className="min-h-screen flex items-center justify-center bg-white dark:bg-gray-900 transition-colors duration-300">
-            <Motion.button
+            {/* <Motion.button
                 whileTap={{ scale: 0.95 }}
                 whileHover={{ scale: 1.05 }}
                 onClick={toggleDarkMode}
@@ -81,7 +81,7 @@ const LoginPage = () => {
                 className="absolute top-4 right-4 px-4 py-2 bg-transparent dark:bg-gray-700 text-gray-800 dark:text-white rounded"
             >
                 {isDarkMode ? "🔆 Light Mode" : "🌙 Dark Mode"}
-            </Motion.button>
+            </Motion.button> */}
 
             <Motion.form
                 initial={{ scale: 0.9, opacity: 0 }}

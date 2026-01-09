@@ -98,13 +98,13 @@ const SignupPage = () => {
     return (
         <div className = "min-h-screen flex items-center justify-center bg-white dark:bg-gray-900 transition-colors duration-300">
         {/* Optional Dark Mode toggle button */}
-            <Motion.button
+            {/* <Motion.button
                 onClick = {toggleDarkMode}
                 whileTap = {{ scale: 0.95 }}
                 whileHover = {{ scale: 1.05 }}
                 className = "absolute top-4 right-4 px-4 py-2 bg-transparent  dark:bg-gray-700 text-gray-800 dark:text-white rounded"
             >{isDarkMode ? "🔆 Light Mode" : "🌙 Dark Mode"}
-            </Motion.button>
+            </Motion.button> */}
             <form className = "bg-[#1e293b] text-white p-8 rounded-xl shadow-xl w-full max-w-md"
                 onSubmit = {handleSubmit}>
                     <h1 className= "text-2xl font-bold text-center mb-2">FlatMate</h1>
